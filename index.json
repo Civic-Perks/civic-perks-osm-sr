@@ -2,12 +2,12 @@
  "schema": "civic-perks.osm-places/country/2/index",
  "country": {
   "iso": "SR",
-  "name": "SR"
+  "name": "Suriname"
  },
  "at": "2026-12-09T21:01:26Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
- "attribution": "\u00a9 OpenStreetMap contributors",
+ "attribution": "© OpenStreetMap contributors",
  "count": 7295,
  "parts": [
   {
