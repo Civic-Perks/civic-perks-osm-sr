@@ -4,21 +4,21 @@
   "iso": "SR",
   "name": "Suriname"
  },
- "at": "2026-12-09T21:01:26Z",
+ "at": "2026-12-22T10:06:38Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 7295,
+ "count": 7330,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 7295,
-   "bytes": 503524,
+   "count": 7330,
+   "bytes": 505993,
    "south": 1.9612,
    "north": 5.9938
   }
  ],
- "bytes": 503524,
+ "bytes": 505993,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -29,15 +29,24 @@
    {
     "file": "cities/part-0001.json",
     "count": 685,
-    "bytes": 45842,
+    "bytes": 45848,
     "south": 2.0244,
     "north": 5.9542
    }
   ],
-  "bytes": 45842
+  "bytes": 45848
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T10:06:38Z",
+  "count": 106,
+  "routes": 0,
+  "parts": 1,
+  "routeParts": 0,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-sr",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 1198
+ "cells": 1204
 }
